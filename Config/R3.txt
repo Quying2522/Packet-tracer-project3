@@ -1,0 +1,17 @@
+hostname R3
+interface FastEthernet0/0
+ ip address 192.168.19.129 255.255.255.192
+ ip helper-address 192.168.19.242
+ no shutdown
+interface FastEthernet1/0
+ ip address 192.168.19.225 255.255.255.240
+ ip helper-address 192.168.19.242
+ no shutdown
+interface FastEthernet0/1
+ ip address 192.168.19.254 255.255.255.252
+ no shutdown
+ip route 192.168.19.0 255.255.255.128 192.168.19.253
+ip route 192.168.19.192 255.255.255.224 192.168.19.253
+ip route 192.168.19.240 255.255.255.248 192.168.19.253
+ip route 192.168.19.248 255.255.255.252 192.168.19.253
+end

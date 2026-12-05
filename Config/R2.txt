@@ -1,0 +1,15 @@
+hostname R2
+interface FastEthernet0/0
+ ip address 192.168.19.250 255.255.255.252
+ no shutdown
+interface FastEthernet1/0
+ ip address 192.168.19.241 255.255.255.248
+ no shutdown
+interface FastEthernet0/1
+ ip address 192.168.19.253 255.255.255.252
+ no shutdown
+ip route 192.168.19.0 255.255.255.128 192.168.19.249
+ip route 192.168.19.192 255.255.255.224 192.168.19.249
+ip route 192.168.19.128 255.255.255.192 192.168.19.254
+ip route 192.168.19.224 255.255.255.240 192.168.19.254
+end

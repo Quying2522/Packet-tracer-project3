@@ -1,0 +1,38 @@
+DHCP-DNS Server
+
+IPv4 Address: 192.168.19.242
+Subnet Mask: 255.255.255.248
+Default Gateway: 192.168.19.241
+DNS Server: 192.168.19.242
+
+DHCP Pool Sales
+Default Gateway: 192.168.19.1
+DNS Server: 192.168.19.242
+Start IP Address: 192.168.19.2
+Subnet Mask: 255.255.255.128
+Maximum Number of Users: 100
+
+DHCP Pool IT
+Default Gateway: 192.168.19.193
+DNS Server: 192.168.19.242
+Start IP Address: 192.168.19.194
+Subnet Mask: 255.255.255.224
+Maximum Number of Users: 25
+
+DHCP Pool Marketing
+Default Gateway: 192.168.19.129
+DNS Server: 192.168.19.242
+Start IP Address: 192.168.19.130
+Subnet Mask: 255.255.255.192
+Maximum Number of Users: 50
+
+DHCP Pool HR
+Default Gateway: 192.168.19.225
+DNS Server: 192.168.19.242
+Start IP Address: 192.168.19.226
+Subnet Mask: 255.255.255.240
+Maximum Number of Users: 12
+
+DNS A Record
+Name: www.nhom19.lab
+Address: 192.168.19.243

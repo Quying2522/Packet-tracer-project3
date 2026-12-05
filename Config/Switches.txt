@@ -1,0 +1,34 @@
+SW1
+enable
+configure terminal
+hostname SW1
+end
+copy running-config startup-config
+
+SW2
+enable
+configure terminal
+hostname SW2
+end
+copy running-config startup-config
+
+SW3
+enable
+configure terminal
+hostname SW3
+end
+copy running-config startup-config
+
+SW4
+enable
+configure terminal
+hostname SW4
+end
+copy running-config startup-config
+
+SW5
+enable
+configure terminal
+hostname SW5
+end
+copy running-config startup-config
